@@ -68,7 +68,7 @@ Desafio_Nelson_01/
 ## 🎥 Enlaces de Entrega
 
 - **Repositorio de GitHub:** ` https://github.com/Nelson2142/Desafio_Nelson_01.git`
-- **Video de la Defensa:** ``
+- **Video de la Defensa:** `https://drive.google.com/file/d/1Iu_wNU5gRdbCi0PaQ8fvTD14ctpcljDY/view?usp=sharing`
 
 ---
 
