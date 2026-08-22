@@ -55,22 +55,20 @@ Estandarización de un protocolo de auditoría con herramientas como `nmap`, `ss
 ## 📁 Estructura del Repositorio
 
 ```
-Desafio_[NombreEquipo]_[NumeroDeOrden]/
+Desafio_Nelson_01/
 ├── README.md              # Este archivo - resumen ejecutivo e integración
 ├── storage.md              # Solución de almacenamiento (RAID)
 ├── packages.md              # Solución de gestión de paquetes (repositorio espejo)
 ├── networking.md              # Solución de configuración de red (Netplan/VirtualBox)
 ├── diagnostics.md              # Solución de diagnóstico y verificación de red
-└── scripts/                 # (Opcional) Scripts de automatización
-    └── audit_network.sh
 ```
 
 ---
 
 ## 🎥 Enlaces de Entrega
 
-- **Repositorio de GitHub:** `[COMPLETAR CON EL ENLACE DEL REPOSITORIO]`
-- **Video de la Defensa:** `[COMPLETAR CON EL ENLACE DEL VIDEO]`
+- **Repositorio de GitHub:** ` https://github.com/Nelson2142/Desafio_Nelson_01.git`
+- **Video de la Defensa:** ``
 
 ---
 
